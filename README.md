@@ -9,7 +9,7 @@ LinkedIn: [https://www.linkedin.com/in/andrea-g-a-stine/](https://www.linkedin.c
 
 **Office:**
 
-Room 2011, LIX - UMR 7161 \
+Room 2011, LIX \
 École Polytechnique \
 1 rue Honoré d'Estienne d'Orves \
 Bâtiment Alan Turing \
