@@ -1,7 +1,7 @@
 # Andrea Abeje-Stine
 
 ## Where to Find Me
-[abejestine@lix.polytechnique.fr](mailto:abejestine@lix.polytechnique.fr) \
+Email: [abejestine@lix.polytechnique.fr](mailto:abejestine@lix.polytechnique.fr) \
 Website: [http://www.andreagstine.com](http://www.andreagstine.com) \
 Github: [https://github.com/AndreaGStine](https://github.com/AndreaGAStine) \
 Google Scholar: [https://scholar.google.com/citations?user=ToYbbK0AAAAJ&hl=en&oi=ao](https://scholar.google.com/citations?user=ToYbbK0AAAAJ&hl=en&oi=ao) \
