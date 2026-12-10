@@ -6,6 +6,7 @@ Website: [http://www.andreagstine.com](http://www.andreagstine.com) \
 Github: [https://github.com/AndreaGStine](https://github.com/AndreaGAStine) \
 Google Scholar: [https://scholar.google.com/citations?user=ToYbbK0AAAAJ&hl=en&oi=ao](https://scholar.google.com/citations?user=ToYbbK0AAAAJ&hl=en&oi=ao) \
 LinkedIn: [https://www.linkedin.com/in/andrea-g-a-stine/](https://www.linkedin.com/in/andrea-g-a-stine/)
+arXiv: [https://arxiv.org/search/advanced?advanced=&terms-0-operator=AND&terms-0-term=Abeje-Stine%2C+Andrea&terms-0-field=author&terms-1-operator=OR&terms-1-term=Stine%2C+Andrea&terms-1-field=author](https://arxiv.org/search/advanced?advanced=&terms-0-operator=AND&terms-0-term=Abeje-Stine%2C+Andrea&terms-0-field=author&terms-1-operator=OR&terms-1-term=Stine%2C+Andrea&terms-1-field=author)
 
 **Office:**
 
